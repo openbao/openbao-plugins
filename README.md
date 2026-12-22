@@ -82,8 +82,16 @@ To contribute or build plugins from source, follow these steps:
 
 1. **Build the plugin**
 
+   E.g., for auth aws plugin:
+
    ```sh
-   go build -o openbao-plugin-auth-aws ./auth/aws
+   go build -o openbao-plugin-auth-aws ./auth/aws/cmd
+   ```
+
+   Alternatively, to build a static stripped binary:
+
+   ```sh
+   make auth-aws
    ```
 
 2. Proceed as with a manually downloaded binary (place in `plugin_directory`,
