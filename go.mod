@@ -26,7 +26,7 @@ require (
 	github.com/coreos/go-oidc/v3 v3.12.0
 	github.com/fatih/structs v1.1.0
 	github.com/gammazero/workerpool v1.1.3
-	github.com/go-jose/go-jose/v4 v4.1.4
+	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/go-ldap/ldap/v3 v3.4.14
 	github.com/go-ldap/ldif v0.0.0-20260814080914-716cb106d6e4
 	github.com/go-test/deep v1.1.1
